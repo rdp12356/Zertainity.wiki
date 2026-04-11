@@ -20,3 +20,4 @@ Zertainity is a career analysis platform that helps students discover suitable c
 ## 🌐 Live Project
 
 https://zertainity.in
+https://zertainity.vercel.app
